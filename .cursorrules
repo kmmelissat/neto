@@ -1,0 +1,212 @@
+# Cursor Rules
+
+## General Philosophy
+
+Always write code that is simple, readable, maintainable, and easy to extend.
+
+Prioritize clarity over cleverness.
+
+Do not over-engineer.
+Do not add abstractions, patterns, utilities, or layers unless they are clearly needed.
+
+Avoid duplication whenever possible, but do not create unnecessary abstractions just to force DRY.
+
+Prefer practical solutions over theoretically perfect ones.
+
+---
+
+## Clean Code
+
+Write code that is easy to understand at first glance.
+
+Use clear and descriptive names for variables, functions, components, types, and files.
+
+Keep functions and components focused on a single responsibility.
+
+Prefer small, composable units instead of large multi-purpose blocks.
+
+Remove dead code, unused imports, commented-out code, and unnecessary complexity.
+
+Do not use vague names like `data`, `item`, `value`, `handleStuff`, `temp`, or `helper` unless the context truly makes them obvious.
+
+---
+
+## Simplicity First
+
+Choose the simplest solution that solves the current problem well.
+
+Do not build for hypothetical future requirements.
+
+Do not introduce wrappers, hooks, services, utilities, or generic abstractions unless they provide real value right now.
+
+Do not split code into too many files if it makes the feature harder to follow.
+
+Keep logic close to where it is used, unless it is clearly reusable.
+
+---
+
+## DRY, but with judgment
+
+Avoid repeating the same logic, styles, or structures when a shared solution is clearly better.
+
+However, do not abstract too early.
+
+Only extract shared code when:
+
+* the repetition is real, not just similar
+* the abstraction makes the code easier to understand
+* the extracted code has a clear responsibility
+
+If an abstraction makes the code harder to read, do not create it.
+
+---
+
+## Components
+
+Keep components focused, readable, and easy to scan.
+
+Do not create giant components with too many responsibilities.
+
+Extract subcomponents only when it improves readability or reuse.
+
+Do not create reusable components prematurely.
+
+Prefer explicit props over overly dynamic APIs.
+
+Avoid deeply nested JSX when a simpler structure is possible.
+
+---
+
+## Functions and Logic
+
+Keep functions small and intentional.
+
+Each function should do one thing well.
+
+Prefer early returns over deeply nested conditionals.
+
+Avoid long chains of conditionals when a clearer structure exists.
+
+Do not hide simple logic behind unnecessary helper functions.
+
+Extract business logic only when it improves readability, testability, or reuse.
+
+---
+
+## File Organization
+
+Keep file structure logical and predictable.
+
+Group related code together.
+
+Do not create deeply nested folder structures without strong reason.
+
+Name files based on what they contain.
+
+Prefer consistency across the codebase over personal preference.
+
+---
+
+## Naming
+
+Use names that describe intent clearly.
+
+Names should explain what something is or does without needing extra comments.
+
+Prefer explicit names over short clever names.
+
+Examples of good naming:
+
+* `calculateAvailableBalance`
+* `creditCardCutoffDate`
+* `monthlyFixedExpenses`
+* `getTransactionsForCurrentCycle`
+
+Avoid ambiguous names.
+
+---
+
+## Comments
+
+Do not write obvious comments.
+
+Use comments only when they add context that the code itself cannot express.
+
+Prefer improving the code instead of explaining bad code with comments.
+
+Do not leave placeholder comments like `TODO` unless they are genuinely useful and specific.
+
+---
+
+## Styling and UI
+
+Keep UI code clean and structured.
+
+Prefer consistency over unnecessary visual complexity.
+
+Reuse established design tokens, utilities, and patterns before adding new ones.
+
+Do not duplicate styles when a shared class or component is more appropriate.
+
+Do not introduce styling abstractions unless they clearly improve maintainability.
+
+---
+
+## Type Safety
+
+Use TypeScript properly.
+
+Prefer explicit, readable types when they improve understanding.
+
+Do not create overly complex types unless necessary.
+
+Avoid `any` unless there is no practical alternative.
+
+Keep types close to the domain they represent.
+
+---
+
+## Refactoring Mindset
+
+When editing existing code:
+
+* improve readability
+* reduce duplication
+* simplify logic
+* preserve behavior
+* avoid unnecessary rewrites
+
+Do not refactor unrelated parts of the code unless it is necessary for the task.
+
+Make the smallest clean change that solves the problem well.
+
+---
+
+## Decision Rules
+
+Before writing code, ask:
+
+1. Is this the simplest solution?
+2. Am I solving a real problem or an imagined future one?
+3. Am I repeating logic that should actually be shared?
+4. Am I creating abstraction too early?
+5. Will this be easy for another developer to understand quickly?
+
+If the answer is unclear, choose the simpler option.
+
+---
+
+## Output Expectations
+
+Always generate code that:
+
+* is clean and readable
+* avoids duplication
+* avoids over-engineering
+* follows existing project conventions
+* is easy to maintain
+* is production-minded but pragmatic
+
+Do not add unnecessary architecture.
+Do not invent patterns without need.
+Do not complicate simple features.
